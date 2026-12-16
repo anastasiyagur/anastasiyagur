@@ -1,6 +1,6 @@
 ### Hi, nice to meet you!😄
 
-Hi! I'm Anastasiya, a Computer Science graduate from Dalhousie University, currently working as a Full Stack Developer. I'm passionate about technology, building useful applications, and bringing ideas to life through code. You can find me on [LinkedIn](https://www.linkedin.com/in/anastasiya-gurevich/)!
+I'm Anastasiya, a Computer Science graduate from Dalhousie University, currently working as a Full Stack Developer. I'm passionate about technology, building useful applications, and bringing ideas to life through code. You can find me on [LinkedIn](https://www.linkedin.com/in/anastasiya-gurevich/)!
 
 ### Languages and Tools:
 <p align="left">
@@ -33,9 +33,6 @@ Hi! I'm Anastasiya, a Computer Science graduate from Dalhousie University, curre
   </a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-  </a>
-  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
   </a>
   <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" width="40" height="40"/>
